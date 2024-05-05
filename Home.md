@@ -52,10 +52,10 @@ Musik
 
 # Updates 05.05.24 - 11:30
 
-*Camera follow Skript: Kamera folgt dem Haken
-*Shop System (muss noch auf seperate Seite gepackt werden)
+* Camera follow Skript: Kamera folgt dem Haken
+* Shop System (muss noch auf seperate Seite gepackt werden)
 
 Code to finish/specify: 
-*Border Einrückungen (haken Größe festlegen/Hälfte eigenen, damit der Haken nicht halb aus der Map schaut)
-*Größe des Worldspace in boundary code spezifizieren
-*UI der Zeit visuell festlegen
+* Border Einrückungen (haken Größe festlegen/Hälfte eigenen, damit der Haken nicht halb aus der Map schaut)
+* Größe des Worldspace in boundary code spezifizieren
+* UI der Zeit visuell festlegen
